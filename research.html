@@ -1,182 +1,460 @@
-<html>
-	<head>
-		<link href="style.css" rel="stylesheet">
-		<title>Shangyue Zhu CV</title>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-	</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Shangyue Zhu, Ph.D.</title>
+  <meta name="description" content="Research projects of Shangyue Zhu: wearable motion capture and pathological motion recognition, short-video streaming QoE, and IoT human-centered sensing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
 
-	<body>
-		<header id="header">
-			<!-- resume header with your name and title -->
-			<h1>Welcome to <b>Shangyue</b>'s Blog</h1>
-			<hr>
-    		<p1><a href="https://shangyuezhu.github.io/">Home</a></p1>   |   <p1><a href="/research.html">Research</a></p1>   | <p1><a href="/public.html">Public</a> </p1>
-			<hr>
-		</header>
-		<article id="mainLeft">
-			<section>
-				<h3><b>Motion Detection with Epilepsy-related.  </b></h3>
-				<p>
-					Central Washington University  | 2025 - 
-				</p>
-				<p>
-					This project develops a sensor-based system for detecting and classifying human motion in indoor environments, 
-            		with a focus on epilepsy-related pathology. By integrating IMU sensors (accelerometer and gyroscope) and ultrasonic sensing,
-            		the system recognizes movements such as walking, sitting, falling, or tremors. 
-            		The goal is to enable real-time health monitoring for elderly individuals or patients prone to epileptic seizures.
-            		The project focuses on the development of systems for sensor interfacing, data acquisition, and signal processing, 
-					utilizing techniques such as FFT and time-domain feature extraction to classify human motion.
-					It incorporates machine learning models, including CNNs and RNNs, to identify and differentiate activity patterns with high accuracy. 
-					The framework is designed to be robust in noisy indoor environments and suitable for deployment in practical smart home applications.
-				</p>
-				<br>
-				<br>
+<nav class="site-nav">
+  <div class="container">
+    <a class="brand" href="/">Shangyue Zhu<span class="full">, Ph.D.</span></a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a class="active" href="/research.html">Research</a></li>
+      <li><a href="/public.html">Publications</a></li>
+    </ul>
+  </div>
+</nav>
 
-				<h3><b>Micro-Attention Modeling in Short Video.  </b></h3>
-				<p>
-					Central Washington University  | 2024 - 
-				</p>
-				<p>
-					This project investigates content-based modeling of user attention in short video platforms, 
-					with the goal of predicting second-by-second attention intensity without relying on eye-tracking or behavioral logs.
-					By extracting multimodal features such as motion magnitude, audio fluctuations, facial expressions, and scene transitions, 
-					the system generates micro-attention heatmaps that highlight high-engagement segments across time. 
-					The project focuses on the design of data pipelines for video segmentation, signal extraction, and feature alignment, 
-					using techniques such as optical flow analysis, RMS energy tracking, and facial landmark detection. 
-					To model temporal attention dynamics, the system incorporates 1D convolutional neural networks (CNNs) and Transformer-based architectures, trained on weakly-supervised and contrastive learning frameworks. 
-					The resulting platform supports applications in educational microlearning, video pacing optimization, and creator feedback tools, offering a scalable and privacy-preserving alternative to intrusive user tracking methods.
-				</p>
-				<br>
-				<br>
+<header class="page-head">
+  <div class="container">
+    <h1>Research</h1>
+    <p>
+      My research sits where IoT systems, human-centered sensing and adaptive computing meet.
+      I ask how lightweight, privacy-preserving devices can recognize and anticipate human behavior,
+      and how networks can deliver data-heavy media without wasting bandwidth.
+      Select any project to read its full description, or follow the links to the papers.
+    </p>
+    <div class="jump">
+      <a class="btn" href="#health"><i class="fas fa-heartbeat"></i> Wearable Health Sensing</a>
+      <a class="btn" href="#video"><i class="fas fa-play-circle"></i> Short-Video Streaming</a>
+      <a class="btn" href="#iot"><i class="fas fa-broadcast-tower"></i> IoT Sensing</a>
+    </div>
+  </div>
+</header>
 
+<main class="container">
 
-				<h3><b>Short Video wastage.  </b></h3>
-				<p>
-					University of Notre Dame | 2023-2025
-				</p>
-				<p>
-					This project presents KBL (Key Buffer Logic), a client-side framework designed to improve QoE and network efficiency for short-form video platforms in dynamic mobile environments. KBL integrates Buffer Boundary Management, Pre-loading Strategy, and Bitrate Selection, guided by a real-time throughput estimator for stable network prediction.
+  <!-- ================= Vision ================= -->
+  <section class="theme-section">
+    <div class="section-head"><h2>Research Vision</h2></div>
+    <p class="intro">
+      My long-term goal is an intelligent, trustworthy IoT health ecosystem: everyday wearables that collect
+      reliable motion data, recognize pathological movement, and eventually forecast health events through
+      personalized models and generative digital twins.
+    </p>
+    <figure class="vision">
+      <a href="/Images/Research/pipeline.png"><img src="/Images/Research/pipeline.png" alt="Research pipeline from IoT data collection and motion recognition to pathological event prediction and generative digital twins" loading="lazy"></a>
+      <figcaption>Research pipeline: from IoT sensing (short term) to predictive, personalized healthcare (long term).</figcaption>
+    </figure>
+  </section>
 
-An extended QoE-efficiency metric is introduced, combining video quality, startup delay, rebuffering, quality switching, residual buffer (L), and data usage (W), calibrated through sensitivity analysis. Experiments across varied network conditions show up to 58% data waste reduction over existing strategies, with QoE preserved or improved.
+  <!-- ================= Health ================= -->
+  <section class="theme-section" id="health">
+    <div class="section-head"><h2>Wearable Health Sensing</h2></div>
+    <p class="intro">
+      Neurological disorders such as epilepsy and Parkinson's disease cause motor events that often happen
+      outside the clinic. This line of work turns commodity phones and watches into trustworthy research
+      instruments and learns to recognize pathological motion from their data.
+    </p>
 
-KBL offers a scalable, behavior-aware solution for optimizing mobile video delivery and is well-suited for future deployment in edge-based and smart buffering systems.
-				</p>
-				<br>
-				<br>
+    <!-- MotionWatch -->
+    <article class="proj" id="motionwatch">
+      <figure class="visual">
+        <a href="/Images/MotionWatch/architecture.png"><img src="/Images/MotionWatch/architecture.png" alt="MotionWatch architecture: smartwatch, smartphone and cloud tiers" loading="lazy"></a>
+        <figcaption>Watch, phone and cloud tiers, with separate live and logging channels.</figcaption>
+      </figure>
+      <div>
+        <div class="meta"><span>2025 – present · Central Washington University</span><span class="status">Active</span></div>
+        <h3>MotionWatch: Phone–Watch Platform for Healthcare Motion Capture</h3>
+        <p class="summary">
+          An Android/Wear OS platform that runs a phone and a watch as a wearable-IoT edge pair to capture paired
+          six-axis IMU data, give live feedback during recording, and export complete session files. It measures
+          what a consumer device pair actually delivers, so the data can be trusted for research.
+        </p>
+        <div class="outcomes">
+          <div class="outcome"><b>1.68M</b> sensor rows across 601 sessions</div>
+          <div class="outcome"><b>4</b> scripted motions: jerking, tonic, tremor, falls</div>
+        </div>
+        <ul class="tags"><li class="tag">Wearable IoT</li><li class="tag">Android / Wear OS</li><li class="tag">mHealth</li></ul>
+        <div class="actions">
+          <span class="btn"><i class="far fa-file-alt"></i> IEEE ICCE 2027 (to appear)</span>
+        </div>
+      </div>
+      <details>
+        <summary><span class="closed">Read full description</span><span class="open">Hide full description</span></summary>
+        <div class="full">
+          <p>
+            Many motor events relevant to neurological and mobility research happen outside clinical observation,
+            where evidence is limited to recall, short visits, or proprietary device summaries. Phones and watches
+            are widely carried and sensor-rich, but most products only summarize activity and rarely expose
+            synchronized raw streams or document their timing. MotionWatch fills that gap as a research
+            data-collection platform, not a diagnostic device.
+          </p>
+          <h4>How it works</h4>
+          <ul>
+            <li>The watch selects a scripted motion and controls the session; both devices log full-rate accelerometer and gyroscope data locally as CSV.</li>
+            <li>A down-sampled watch stream (~10&nbsp;Hz) drives a live monitor on the phone over the device-to-device link, so an operator can catch a disconnected watch or wrong label during collection.</li>
+            <li>An on-phone inference module (TorchScript) shows the predicted motion, and completed sessions sync to Firebase for offline analysis.</li>
+          </ul>
+          <h4>Key findings</h4>
+          <ul>
+            <li>Five healthy adults completed six collection sets: 1.68 million timestamped rows in 1,198 CSV files and 601 sessions, with a reason-coded audit of usable yield.</li>
+            <li>The watch holds the requested 50&nbsp;Hz, while the phone free-runs near 125&nbsp;Hz.</li>
+            <li>Shared-board impacts reveal 0.5–1.4&nbsp;s effective timestamp offsets, so close timestamps do not guarantee physical synchronization.</li>
+            <li>A low-rate live path stays timely, whereas full-rate streaming can queue for tens of seconds.</li>
+          </ul>
+          <div class="gallery">
+            <figure><a href="/Images/MotionWatch/signals.png"><img src="/Images/MotionWatch/signals.png" alt="Accelerometer traces for jerking, tonic, tremor and falls" loading="lazy"></a><figcaption>Accelerometer traces of the four scripted motions.</figcaption></figure>
+            <figure><a href="/Images/MotionWatch/live_monitor.png"><img src="/Images/MotionWatch/live_monitor.png" alt="MotionWatch live monitor screen on the phone" loading="lazy"></a><figcaption>Live monitor on the phone during recording.</figcaption></figure>
+          </div>
+          <p style="margin-top:14px">With Chunming Gao (CWU) and Zedong Peng (University of Montana).</p>
+        </div>
+      </details>
+    </article>
 
-				<h3><b>Measurement Study across Short Video Services  </b></h3>
-				<p>
-					University of Notre Dame & AT&T Labs Research | 2021 - 2022
-				</p>
-				<p>
-					Short videos have emerged recently as a popular form of short-duration User Generated Content
-(UGC) within modern social media. <a href="/Images/ShortVideos/Shortvideo_poster_0225.pdf">This work</a> provided a comprehensive comparison of four popular
-short video services. In particular, the work focuses on exploring content characteristics and evaluating
-the video quality across resolutions for each service. By conducting an experimental study, the work
-investigates data consumption and finally evaluates achieved QoE under different network scenarios
-and application configurations. <a href="https://dl.acm.org/doi/10.1145/3524273.3528186">Read more</a>
-				</p>
-				<br>
-				<br>
+    <!-- Seizure detection -->
+    <article class="proj" id="seizure">
+      <figure class="visual">
+        <a href="/Images/MotionWatch/signals.png"><img src="/Images/MotionWatch/signals.png" alt="IMU signals of seizure-like motions" loading="lazy"></a>
+        <figcaption>Wrist IMU patterns that the models learn to separate.</figcaption>
+      </figure>
+      <div>
+        <div class="meta"><span>2025 – present · Central Washington University</span><span class="status">Active</span></div>
+        <h3>Seizure-like Motion Recognition with Deep Learning</h3>
+        <p class="summary">
+          Deep-learning models that recognize seizure-like motion such as tremor, jerking, tonic stiffening and
+          falls from wearable IMU data. The project is built with undergraduate capstone teams and explores
+          generative models to make up for scarce clinical data.
+        </p>
+        <ul class="tags"><li class="tag">CNN-LSTM</li><li class="tag">Generative data</li><li class="tag">Undergraduate research</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://doi.org/10.1109/CCWC67433.2026.11393865"><i class="far fa-file-alt"></i> IEEE CCWC 2026 paper</a>
+        </div>
+      </div>
+      <details>
+        <summary><span class="closed">Read full description</span><span class="open">Hide full description</span></summary>
+        <div class="full">
+          <p>
+            Disorders such as epilepsy often show subtle, cyclical motion changes, and detecting these cues in
+            daily life could enable timely intervention. The challenges are limited clinical data, variation
+            between individuals, and noisy signals from consumer sensors.
+          </p>
+          <h4>Approach</h4>
+          <ul>
+            <li>Adaptive temporal segmentation captures transitions in movement; time- and frequency-domain (FFT) features keep both rhythmic and transient characteristics.</li>
+            <li>CNN-LSTM models classify motion windows; trained models run on the phone through the MotionWatch inference module.</li>
+            <li>To overcome data scarcity, the project explores synthetic motion generation with TimeGAN and diffusion-based reconstruction.</li>
+          </ul>
+          <h4>Research in the classroom</h4>
+          <p>
+            A dual-instructor capstone model separates course logistics from research mentorship. In the pilot,
+            a student team assembled wearable IMU hardware, collected and labeled motion data, and built a full
+            CNN-LSTM pipeline. The 2026 team built the MotionWatch Android data-collection app. The teaching
+            model is described in the CCWC 2026 paper with Chunming Gao.
+          </p>
+        </div>
+      </details>
+    </article>
 
+    <!-- Figur8 -->
+    <article class="proj" id="figur8">
+      <figure class="visual">
+        <a href="/Images/Figur8/jump.png"><img src="/Images/Figur8/jump.png" alt="Wearable sensor data with labeled jump segments" loading="lazy"></a>
+        <figcaption>Sensor data with video-aligned jump labels.</figcaption>
+      </figure>
+      <div>
+        <div class="meta"><span>2018 · Figur8, Inc.</span></div>
+        <h3>Jumping Motion Recognition from Wearable Sensors</h3>
+        <p class="summary">
+          Identified jump phases (take-off and landing) in time-series data from a wearable muscle-stretch sensor,
+          using video-aligned labels to train an LSTM model.
+        </p>
+        <ul class="tags"><li class="tag">LSTM</li><li class="tag">Wearables</li><li class="tag">Industry</li></ul>
+        <div class="actions">
+          <a class="btn" href="/Researches/Figur8.html"><i class="fas fa-images"></i> Project page with results</a>
+        </div>
+      </div>
+      <details>
+        <summary><span class="closed">Read full description</span><span class="open">Hide full description</span></summary>
+        <div class="full">
+          <ul>
+            <li>Built a non-relational database for the collected sensor data, marked with jump points.</li>
+            <li>Built a Python API to visualize sensor data on a web page, and an iOS video player in Swift.</li>
+            <li>Normalized and reshaped the series, then trained an LSTM that labels jump segments against the video-marked ground truth.</li>
+          </ul>
+          <div class="gallery">
+            <figure><a href="/Images/Figur8/model.png"><img src="/Images/Figur8/model.png" alt="LSTM model" loading="lazy"></a><figcaption>LSTM model.</figcaption></figure>
+            <figure><a href="/Images/Figur8/test1.png"><img src="/Images/Figur8/test1.png" alt="Prediction versus labels" loading="lazy"></a><figcaption>Predicted vs. labeled jumps.</figcaption></figure>
+          </div>
+        </div>
+      </details>
+    </article>
+  </section>
 
-				<!-- <h3><b>Short Video Services  </b></h3>
-				<p>
-					AT&T Labs Research | Jun - Aug 2021
-				</p>
-				<p>
-					Shortion and finally evaluate achieved QoE under different network scenarios
-and application configurations. Coming soon<a href="/Researches/ATT.html">Read more</a>
-				</p>
-				<br>
-				<br> -->
+  <!-- ================= Video ================= -->
+  <section class="theme-section" id="video">
+    <div class="section-head"><h2>Short-Video Streaming &amp; Quality of Experience</h2></div>
+    <p class="intro">
+      Short-video apps pre-load clips that users often swipe past, wasting cellular data. Working with the
+      University of Notre Dame and AT&amp;T Labs Research, I measure these systems and design client-side
+      algorithms that balance data efficiency with playback quality.
+    </p>
 
-				<!-- <h3><b>TikTok Characteristics.  </b></h3>
-				<p>
-					University of Notre Dame | 2020 - 2021
-				</p>
-				<p>
-					This research target to understand the characteristics of the short video streams in particular on
-TikTok platform. This research presents the principle of preload mechanism in TikTok app contains
-the preload video number and size. In addition, combining the above TikTok users data, this
-research built a Markov chain model to emulate TikTok user behaviors. By emulating user behavior
-and constructing TikTok download mode, this research provides the evaluation results of data
-consumption during watching TikTok videos.  
-				</p>
-				<br>
-				<br> -->
+    <!-- KBL -->
+    <article class="proj" id="kbl">
+      <figure class="visual">
+        <a href="/Images/KBL/kettle.png"><img src="/Images/KBL/kettle.png" alt="Kettle-style buffer loading: fill the current buffer, then pre-load the next before it runs out" loading="lazy"></a>
+        <figcaption>The "kettle" idea: top up the current video, pre-load the next only when needed.</figcaption>
+      </figure>
+      <div>
+        <div class="meta"><span>2023 – 2025 · Notre Dame · CWU</span></div>
+        <h3>KBL: Kettle-style Buffer Loading for Short Videos</h3>
+        <p class="summary">
+          A client-side framework that decides how much of the current and upcoming videos to download, and at
+          what bitrate, guided by a real-time throughput estimator. It cuts wasted data sharply while keeping
+          playback smooth.
+        </p>
+        <div class="outcomes">
+          <div class="outcome"><b>58%</b> less data waste than existing strategies</div>
+          <div class="outcome"><b>QoE</b> preserved or improved</div>
+        </div>
+        <ul class="tags"><li class="tag">Pre-loading</li><li class="tag">ABR</li><li class="tag">Mobile networks</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://ieeexplore.ieee.org/abstract/document/11133822"><i class="far fa-file-alt"></i> ICCCN 2025 paper</a>
+          <a class="btn" href="https://doi.org/10.1109/ACCESS.2026.3706069"><i class="far fa-file-alt"></i> IEEE Access 2026 survey</a>
+        </div>
+      </div>
+      <details>
+        <summary><span class="closed">Read full description</span><span class="open">Hide full description</span></summary>
+        <div class="full">
+          <p>
+            KBL integrates three modules: <b>buffer-boundary management</b> (how far ahead to fill the current
+            video), a <b>pre-loading strategy</b> (when to start the next videos), and <b>bitrate selection</b>.
+            A throughput estimator stabilizes network prediction so the modules react to real conditions rather than noise.
+          </p>
+          <h4>Evaluation</h4>
+          <ul>
+            <li>An extended QoE-efficiency metric combines video quality, start-up delay, rebuffering and quality switching with residual buffer (L) and data usage (W), calibrated by sensitivity analysis.</li>
+            <li>Across diverse network scenarios, KBL reduced data waste by up to 58% compared with existing short-video strategies.</li>
+            <li>A companion survey in IEEE Access (with Annapurna Bisalamma Puttaswamy and Aaron Striegel) reviews QoE models and trade-offs specific to short video.</li>
+          </ul>
+          <div class="gallery">
+            <figure><a href="/Images/KBL/workflow.png"><img src="/Images/KBL/workflow.png" alt="KBL client workflow with buffer boundary, pre-loading and bitrate selection" loading="lazy"></a><figcaption>KBL client workflow.</figcaption></figure>
+          </div>
+        </div>
+      </details>
+    </article>
 
-				<h3><b>Congestion Prediction in WiFi Video Streaming.  </b></h3>
-				<p>
-					University of Notre Dame | 2019 - 2020
-				</p>
-				<p>
-					This research aims to detect the network changes to deliver a better rate adaptation mechanism for
-adaptive video streaming. This research proposes an algorithm, Congestion Prediction-DASH (CP-
-DASH), which is designed to prevent stalling and maximize video quality. The CP-DASH algorithm
-leverages the aggregate MAC protocol data unit information provided by Block Acknowledgement
-aggregate control packets to allow a WiFi device to passively predict link congestion. 
-<a href="https://ieeexplore.ieee.org/abstract/document/9209675">Read more</a>
-				</p>
-				<br>
-				<br>
+    <!-- Micro-attention -->
+    <article class="proj" id="micro-attention">
+      <figure class="visual">
+        <a href="/Images/Diagrams/micro_attention.svg"><img src="/Images/Diagrams/micro_attention.svg" alt="Multimodal cues feed a temporal model that outputs a micro-attention heatmap" loading="lazy"></a>
+        <figcaption>Multimodal cues → temporal model → attention heatmap.</figcaption>
+      </figure>
+      <div>
+        <div class="meta"><span>2024 – present · Central Washington University</span><span class="status">Active</span></div>
+        <h3>Micro-Attention Modeling in Short Video</h3>
+        <p class="summary">
+          Predicts second-by-second viewer attention from video content alone, without eye-tracking or
+          behavioral logs, producing heatmaps that highlight the most engaging moments.
+        </p>
+        <ul class="tags"><li class="tag">Multimodal learning</li><li class="tag">Transformers</li><li class="tag">Privacy</li></ul>
+      </div>
+      <details>
+        <summary><span class="closed">Read full description</span><span class="open">Hide full description</span></summary>
+        <div class="full">
+          <ul>
+            <li>Pipelines segment videos and extract motion (optical flow), audio energy (RMS), facial landmarks and expressions, and scene transitions, then align them in time.</li>
+            <li>1D convolutional networks and Transformer temporal models learn attention dynamics, trained with weak supervision and contrastive learning.</li>
+            <li>Applications include educational micro-learning, video pacing, and creator feedback tools, as a privacy-preserving alternative to intrusive user tracking.</li>
+          </ul>
+        </div>
+      </details>
+    </article>
 
-				<h3><b>Jumping Motion Recognition.  </b></h3>
-				<p>
-					Figur8. Inc | Feb - Jul 2018
-				</p>
-				<p>
-					The purpose of this research is to extract the motion features, such as jumping
-up and down. The data comes from a specific muscle sensor, which records muscle stretch during
-jumping. Through Recurrent Neural Network modeling, the movement characteristics of the jump
-are separated, and extracted the jumping features to recognize the specific activities. 
-<a href="/Researches/Figur8.html">Read more</a>
+    <!-- Swipe Along -->
+    <article class="proj" id="swipe-along">
+      <figure class="visual">
+        <a href="/Images/ShortVideos/preloading_policy.jpg"><img src="/Images/ShortVideos/preloading_policy.jpg" alt="Pre-loading example: videos remain playable after the network is cut" loading="lazy"></a>
+        <figcaption>With the network cut, pre-loaded videos still play.</figcaption>
+      </figure>
+      <div>
+        <div class="meta"><span>2020 – 2023 · Notre Dame · AT&amp;T Labs Research</span></div>
+        <h3>Swipe Along: Measuring Short-Video Services</h3>
+        <p class="summary">
+          A comparison of four popular short-video services (TikTok, YouTube Shorts, Instagram Reels and
+          Facebook Watch) covering encoding quality, pre-loading behavior, data use and QoE, which led to
+          waste-saving pre-loading algorithms.
+        </p>
+        <div class="outcomes">
+          <div class="outcome"><b>48%</b> less wasted data with waste-saver</div>
+          <div class="outcome"><b>50%</b> lower data use via buffer-boundary reduction</div>
+        </div>
+        <ul class="tags"><li class="tag">Measurement</li><li class="tag">VMAF</li><li class="tag">AT&amp;T collaboration</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://dl.acm.org/doi/10.1145/3524273.3528186"><i class="far fa-file-alt"></i> ACM MMSys 2022 paper</a>
+          <a class="btn" href="/Images/ShortVideos/Shortvideo_poster_0225.pdf"><i class="far fa-image"></i> Poster</a>
+        </div>
+      </div>
+      <details>
+        <summary><span class="closed">Read full description</span><span class="open">Hide full description</span></summary>
+        <div class="full">
+          <ul>
+            <li>Collected video metadata, quality options and resolutions from four services with Python scripts, and scored encoding quality across resolutions with VMAF.</li>
+            <li>Inferred each service's pre-loading policy from encrypted traffic, and measured data consumption and QoE on cellular (4G/5G) and Wi-Fi (802.11ac/ax) networks, including "data saver" modes.</li>
+            <li>Designed waste-saver algorithms that predict viewing duration to decide how much to pre-load, evaluated in a Python emulator against four existing methods (up to 48% less waste).</li>
+            <li>At AT&amp;T Labs Research, buffer-boundary reduction cut data consumption by up to 50% compared with current strategies.</li>
+          </ul>
+          <div class="gallery">
+            <figure><a href="/Images/ATT/datawithsipe.png"><img src="/Images/ATT/datawithsipe.png" alt="Downloaded data over time with swipe events" loading="lazy"></a><figcaption>Download bursts line up with user swipes.</figcaption></figure>
+            <figure><a href="/Images/ATT/Pre-loading%20Detect.png"><img src="/Images/ATT/Pre-loading%20Detect.png" alt="Classifying traffic into pre-loaded swipes and in-play loading" loading="lazy"></a><figcaption>Detecting pre-loading from encrypted traffic.</figcaption></figure>
+          </div>
+        </div>
+      </details>
+    </article>
 
-				</p>
-				<br>
-				<br>
+    <!-- CP-DASH -->
+    <article class="proj" id="cpdash">
+      <figure class="visual">
+        <a href="/Images/Diagrams/cpdash.svg"><img src="/Images/Diagrams/cpdash.svg" alt="CP-DASH predicts Wi-Fi congestion from Block ACK feedback and adapts bitrate early" loading="lazy"></a>
+        <figcaption>Block ACK feedback → congestion prediction → early bitrate adaptation.</figcaption>
+      </figure>
+      <div>
+        <div class="meta"><span>2019 – 2023 · University of Notre Dame</span></div>
+        <h3>Wi-Fi Congestion Prediction &amp; Network Measurement</h3>
+        <p class="summary">
+          CP-DASH lets a Wi-Fi client passively predict link congestion from frame-aggregation feedback, so
+          adaptive streaming can lower its bitrate before a stall happens.
+        </p>
+        <div class="outcomes"><div class="outcome"><b>20%</b> fewer stalls vs. five rate-selection algorithms</div></div>
+        <ul class="tags"><li class="tag">Wi-Fi MAC</li><li class="tag">DASH</li><li class="tag">ns-3</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://ieeexplore.ieee.org/abstract/document/9209675"><i class="far fa-file-alt"></i> ICCCN 2020 paper</a>
+        </div>
+      </div>
+      <details>
+        <summary><span class="closed">Read full description</span><span class="open">Hide full description</span></summary>
+        <div class="full">
+          <p>
+            CP-DASH uses the aggregate MAC protocol data unit (A-MPDU) information carried in Block
+            Acknowledgement frames to detect congestion on the link, without sending extra probe traffic.
+            Experiments in the ns-3 simulator compared it with five contemporary rate-selection algorithms.
+          </p>
+          <h4>Related network measurement work</h4>
+          <ul>
+            <li><a href="https://doi.org/10.1109/ICCCN58024.2023.10230205">On the Harmful Effects of Active Network Probing</a> (ICCCN 2023)</li>
+            <li><a href="https://doi.org/10.1109/ICC45041.2023.10279020">rePurpose: A Case for Versatile Network Measurement</a> (IEEE ICC 2023)</li>
+            <li><a href="https://doi.org/10.1109/ICCCN52240.2021.9522344">An Open, Real-World Dataset of Cellular UAV Communication Properties</a> (ICCCN 2021)</li>
+          </ul>
+        </div>
+      </details>
+    </article>
+  </section>
 
-				<h3><b>Activities Recognition in Smart home.  </b></h3>
-				<p>
-					Ball State Univeristy | 2017
-				</p>
-				<p>
-					The research proposed a signals solution, Activities Recognition based on Signal Filter (ARSF), 
-					to recognize human activities through commodity off-the-shelf radar sensors.
-					The radar sensors detect abnormal and instantaneous motion situations by high-frequency radio signal. 
-					The research purpose is to recognize the specific activities of residents in smart homes. 
-					During this project, I designed a motion separation algorithm, which extracts the corresponding motion data from the whole data background.
-					Developed an activity recognition system based on distinct features, 
-					which distinguishes the distinct motions. <a href="https://ieeexplore.ieee.org/abstract/document/8422107">Read more</a>
-				</p>
-				<br>
-				<br>
+  <!-- ================= IoT ================= -->
+  <section class="theme-section" id="iot">
+    <div class="section-head"><h2>IoT &amp; Human-Centered Sensing</h2></div>
+    <p class="intro">
+      Recognizing and locating people indoors without cameras or intrusive wearables, using low-power radar
+      and ultrasonic devices suited to smart homes and assisted living.
+    </p>
 
-				<h3><b>User Localization based on Ultrasonic Beamforming.  </b></h3>
-				<p>
-					Ball State Univeristy | 2016 - 2017
-				</p>
-				<p>
-					This <a href="/Images/BSU/Poster_shangyue.pdf">research</a> work designs and develops a noninvasive distance-based user localization and tracking
-solution, DiLT, for smart systems. DiLT consists of a mechanical ultrasonic beam-forming design
-for omni-space sensing, a contrastive divergence learning to localize a user and a binary back-off 
-algorithm to track the motion of the user. During this project, I designed an ultrasonic
-scanning platform to track the users' location. Developed a location tracking algorithm to filter
-the environment and noise to identify the specific users' location. <a href="https://ieeexplore.ieee.org/abstract/document/8390385">Read more</a>
-				</p>
-				<br>
-				<br>
-				
+    <!-- Radar -->
+    <article class="proj" id="radar">
+      <figure class="visual">
+        <a href="/Images/Diagrams/radar_arsf.svg"><img src="/Images/Diagrams/radar_arsf.svg" alt="Radar signal filter and motion-intensity features classify four indoor activities" loading="lazy"></a>
+        <figcaption>Radar reflections → signal filter → motion features → activities.</figcaption>
+      </figure>
+      <div>
+        <div class="meta"><span>2017 · Ball State University</span></div>
+        <h3>Activity Recognition with Ambient Radar (ARSF)</h3>
+        <p class="summary">
+          Recognizes everyday indoor activities from commodity radar sensors, without cameras or wearables,
+          by filtering motion out of background reflections and classifying motion-intensity features.
+        </p>
+        <div class="outcomes"><div class="outcome"><b>85%</b> average accuracy across four activities</div></div>
+        <ul class="tags"><li class="tag">Radar</li><li class="tag">Signal processing</li><li class="tag">Smart homes</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://ieeexplore.ieee.org/abstract/document/8422107"><i class="far fa-file-alt"></i> IEEE ICC 2018 paper</a>
+        </div>
+      </div>
+      <details>
+        <summary><span class="closed">Read full description</span><span class="open">Hide full description</span></summary>
+        <div class="full">
+          <ul>
+            <li>Activities Recognition based on Signal Filter (ARSF) uses high-frequency radio signals to detect abnormal and instantaneous motion.</li>
+            <li>A motion-separation algorithm extracts movement data from the full background signal.</li>
+            <li>Motion-intensity features with machine learning (K-means clustering) recognize walking, jogging, sit-to-stand and stand-to-sit.</li>
+          </ul>
+        </div>
+      </details>
+    </article>
 
+    <!-- Ultrasonic -->
+    <article class="proj" id="ultrasonic">
+      <figure class="visual">
+        <a href="/Images/BSU/ultrasonic_device.jpg"><img src="/Images/BSU/ultrasonic_device.jpg" alt="Ultrasonic beamforming prototype built on a microcontroller and servo" loading="lazy"></a>
+        <figcaption>Rotating ultrasonic scanning prototype.</figcaption>
+      </figure>
+      <div>
+        <div class="meta"><span>2016 – 2017 · Ball State University</span></div>
+        <h3>DiLT: Localization with Mechanical Ultrasonic Beamforming</h3>
+        <p class="summary">
+          A low-cost, non-invasive system that locates and tracks a person in a room by sweeping an ultrasonic
+          beam and comparing each scan with the room's static background.
+        </p>
+        <ul class="tags"><li class="tag">Ultrasonic</li><li class="tag">Localization</li><li class="tag">Smart homes</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://ieeexplore.ieee.org/abstract/document/8390385"><i class="far fa-file-alt"></i> ICNC 2018 paper</a>
+          <a class="btn" href="/Images/BSU/Poster_shangyue.pdf"><i class="far fa-image"></i> Poster</a>
+        </div>
+      </div>
+      <details>
+        <summary><span class="closed">Read full description</span><span class="open">Hide full description</span></summary>
+        <div class="full">
+          <ul>
+            <li>A mechanical beam-forming design gives omni-directional sensing: the sensor first scans the room to record distances to static objects as background.</li>
+            <li>Contrastive-divergence learning separates a person from the background to localize them.</li>
+            <li>A binary back-off algorithm re-scans the target range to track movement while filtering environmental noise.</li>
+          </ul>
+          <div class="gallery">
+            <figure><a href="/Images/BSU/ultrasonic_scan.jpg"><img src="/Images/BSU/ultrasonic_scan.jpg" alt="Ultrasonic scan of a room measuring distances to objects" loading="lazy"></a><figcaption>Background scan of the room.</figcaption></figure>
+          </div>
+        </div>
+      </details>
+    </article>
+  </section>
 
-			</section>
+</main>
 
-			
-			
+<footer class="site-foot">
+  <div class="container">
+    <span>© 2026 Shangyue Zhu · Central Washington University</span>
+    <span><a href="/">Home</a> · <a href="/public.html">Publications</a></span>
+  </div>
+</footer>
 
-
-		</article>
-			
-		
-	</body>
+<script>
+  // Open a project's full description when it is linked directly (e.g. research.html#kbl).
+  function openFromHash() {
+    var id = location.hash.slice(1);
+    var el = id && document.getElementById(id);
+    if (el && el.classList.contains('proj')) {
+      var d = el.querySelector('details');
+      if (d) d.open = true;
+    }
+  }
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
+</script>
+</body>
 </html>

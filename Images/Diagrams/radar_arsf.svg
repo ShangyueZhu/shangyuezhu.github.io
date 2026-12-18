@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Helvetica, Arial, sans-serif">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a8494"/></marker></defs>
+  <rect width="800" height="380" fill="#fff"/>
+  <!-- room -->
+  <rect x="20" y="40" width="230" height="300" rx="10" fill="#f6f7f9" stroke="#cfd5de"/>
+  <text x="36" y="64" font-size="12" font-weight="700" fill="#7a8494" letter-spacing="1">SMART HOME</text>
+  <rect x="36" y="170" width="26" height="46" rx="4" fill="#1f3a5f"/>
+  <text x="49" y="236" text-anchor="middle" font-size="11" fill="#4a5566">radar</text>
+  <g fill="none" stroke="#9e1b32" stroke-width="2"><path d="M72 178 a30 30 0 0 1 0 30"/><path d="M84 168 a46 46 0 0 1 0 50"/><path d="M96 158 a62 62 0 0 1 0 70" opacity=".6"/></g>
+  <!-- person -->
+  <g stroke="#1d2430" stroke-width="4" stroke-linecap="round" fill="none">
+    <circle cx="184" cy="140" r="12" fill="#1d2430" stroke="none"/>
+    <path d="M184 154 L184 210"/><path d="M184 168 L164 192"/><path d="M184 168 L206 186"/><path d="M184 210 L166 250"/><path d="M184 210 L204 248"/>
+  </g>
+  <text x="135" y="300" font-size="12" fill="#4a5566">no camera, no wearable</text>
+  <line x1="252" y1="190" x2="290" y2="190" stroke="#7a8494" stroke-width="1.5" marker-end="url(#ar)"/>
+  <!-- steps -->
+  <g font-size="13">
+    <rect x="294" y="120" width="150" height="140" rx="10" fill="#fbeef0" stroke="#9e1b32"/>
+    <text x="369" y="146" text-anchor="middle" font-weight="700" fill="#9e1b32">Signal filter</text>
+    <path d="M308 200 l8 -12 l6 22 l6 -30 l6 34 l6 -18 l6 6 l6 -4 l6 2 l6 -1 l6 1 l6 0 l6 0 l6 0 l6 0" fill="none" stroke="#9e1b32" stroke-width="1.8"/>
+    <text x="369" y="236" text-anchor="middle" fill="#4a5566" font-size="12">separate motion from</text>
+    <text x="369" y="252" text-anchor="middle" fill="#4a5566" font-size="12">background reflections</text>
+    <line x1="446" y1="190" x2="474" y2="190" stroke="#7a8494" stroke-width="1.5" marker-end="url(#ar)"/>
+    <rect x="478" y="120" width="140" height="140" rx="10" fill="#1f3a5f"/>
+    <text x="548" y="146" text-anchor="middle" font-weight="700" fill="#fff">Motion intensity</text>
+    <text x="548" y="164" text-anchor="middle" fill="#dfe7f2" font-size="12">features</text>
+    <g fill="#dfe7f2"><circle cx="512" cy="220" r="5"/><circle cx="522" cy="212" r="5"/><circle cx="518" cy="230" r="5"/><circle cx="572" cy="196" r="5" fill="#f3b6c1"/><circle cx="584" cy="206" r="5" fill="#f3b6c1"/><circle cx="578" cy="186" r="5" fill="#f3b6c1"/></g>
+    <text x="548" y="252" text-anchor="middle" fill="#dfe7f2" font-size="12">K-means / ML</text>
+    <line x1="620" y1="190" x2="648" y2="190" stroke="#7a8494" stroke-width="1.5" marker-end="url(#ar)"/>
+  </g>
+  <g font-size="13" fill="#1d2430">
+    <rect x="652" y="96" width="128" height="34" rx="17" fill="#eaf0f7"/><text x="716" y="118" text-anchor="middle">Walking</text>
+    <rect x="652" y="140" width="128" height="34" rx="17" fill="#eaf0f7"/><text x="716" y="162" text-anchor="middle">Jogging</text>
+    <rect x="652" y="184" width="128" height="34" rx="17" fill="#eaf0f7"/><text x="716" y="206" text-anchor="middle">Sit-to-stand</text>
+    <rect x="652" y="228" width="128" height="34" rx="17" fill="#eaf0f7"/><text x="716" y="250" text-anchor="middle">Stand-to-sit</text>
+  </g>
+  <text x="716" y="300" text-anchor="middle" font-size="26" font-weight="700" fill="#9e1b32" font-family="Georgia, serif">85%</text>
+  <text x="716" y="320" text-anchor="middle" font-size="12" fill="#4a5566">average accuracy</text>
+</svg>
